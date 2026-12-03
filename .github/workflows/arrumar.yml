@@ -1,0 +1,20 @@
+name: arrumar
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  arrumar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p newsletters fonts data scripts
+          git mv 20*.jpg newsletters/
+          git mv 20*.pdf newsletters/ || true
+          git mv rubik-*.woff2 fonts/
+          git mv artigos.json atividade.json newsletters.json videos.json data/
+          git mv update_*.py scripts/
+          git config user.name "gabinete"
+          git config user.email "gabinete@users.noreply.github.com"
+          git commit -m "Arrumar ficheiros nas pastas"
+          git push
