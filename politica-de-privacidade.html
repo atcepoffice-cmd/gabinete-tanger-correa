@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade | António Tânger Corrêa</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Rubik';font-weight:300;font-display:swap;src:url(fonts/rubik-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:800;font-display:swap;src:url(fonts/rubik-latin-800-normal.woff2) format('woff2')}
+body{margin:0;font-family:'Rubik',system-ui,sans-serif;font-weight:300;line-height:1.75;color:#181716;background:#fff}
+main{max-width:720px;margin:0 auto;padding:4rem 1.5rem 5rem}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;margin:0 0 2rem}
+h2{font-weight:800;text-transform:uppercase;font-size:1.1rem;letter-spacing:.04em;margin:2.4rem 0 .4rem}
+a{color:#0F3B8C}
+.back{display:inline-block;margin-bottom:2rem;text-decoration:none;border-bottom:2px solid #C8102E;color:inherit}
+</style>
+</head>
+<body>
+<main>
+<div data-l="pt">
+<a class="back" href="index.html">← Voltar ao site</a>
+<h1>Política de privacidade</h1>
+
+<h2>Quem é o responsável</h2>
+<p>Este site é o espaço pessoal do eurodeputado António Tânger Corrêa. Contacto: <a href="mailto:antonio.tangercorrea-office@europarl.europa.eu">antonio.tangercorrea-office@europarl.europa.eu</a>.</p>
+
+<h2>Dados que recolhemos</h2>
+<p>Este site não usa cookies, não tem contas de utilizador e não guarda dados pessoais dos visitantes. As letras do site estão alojadas no próprio site. O site apenas guarda no seu navegador a escolha do idioma (português ou inglês).</p>
+
+<h2>Formulário de contacto</h2>
+<p>O formulário limita-se a abrir o seu programa de email com a mensagem já escrita. Só se envia alguma coisa se carregar em enviar nesse programa. A mensagem chega ao gabinete e é usada apenas para lhe responder.</p>
+
+<h2>Ligações e conteúdos de terceiros</h2>
+<p>As miniaturas dos vídeos vêm do YouTube (Google) e as fotografias podem vir de servidores externos, como a Wikimedia Commons. Ao carregar a página, esses serviços podem receber o seu endereço IP e dados técnicos do navegador, segundo as suas próprias políticas. Ao clicar em ligações para o YouTube, Facebook, Instagram, X, SOL ou outros sites, passa a estar sujeito às regras desses sites.</p>
+
+<h2>Estatísticas de visitas</h2>
+<p data-stats="off">Este site não recolhe estatísticas de visitas.</p>
+<p data-stats="on" hidden>Para saber quantas pessoas visitam o site, usamos uma ferramenta de estatísticas que não usa cookies e não identifica os visitantes. Conta apenas visitas, páginas vistas, país e tipo de dispositivo, de forma agregada e anónima.</p>
+
+<h2>Os seus direitos</h2>
+<p>Pode pedir acesso, retificação ou apagamento de qualquer dado pessoal que nos tenha enviado por email, escrevendo para o endereço acima. Tem também direito a apresentar reclamação à Comissão Nacional de Proteção de Dados (cnpd.pt).</p>
+</div>
+
+<div data-l="en" hidden>
+<a class="back" href="index.html">← Back to the site</a>
+<h1>Privacy policy</h1>
+
+<h2>Who is responsible</h2>
+<p>This website is the personal website of Member of the European Parliament António Tânger Corrêa. Contact: <a href="mailto:antonio.tangercorrea-office@europarl.europa.eu">antonio.tangercorrea-office@europarl.europa.eu</a>.</p>
+
+<h2>Data we collect</h2>
+<p>This website does not use cookies, has no user accounts and does not store visitors' personal data. The fonts are hosted on the site itself. The site only keeps your language choice (Portuguese or English) in your browser.</p>
+
+<h2>Contact form</h2>
+<p>The form simply opens your email program with the message already written. Nothing is sent unless you press send in that program. The message reaches the office and is used only to reply to you.</p>
+
+<h2>Links and third-party content</h2>
+<p>Video thumbnails come from YouTube (Google) and photographs may come from external servers such as Wikimedia Commons. When the page loads, these services may receive your IP address and technical browser data, under their own policies. When you click links to YouTube, Facebook, Instagram, X, SOL or other sites, you become subject to those sites' rules.</p>
+
+<h2>Visit statistics</h2>
+<p data-stats="off">This website does not collect visit statistics.</p>
+<p data-stats="on" hidden>To know how many people visit the site, we use a statistics tool that does not use cookies and does not identify visitors. It only counts visits, page views, country and device type, in aggregate and anonymously.</p>
+
+<h2>Your rights</h2>
+<p>You may ask for access to, correction of or deletion of any personal data you have sent us by email, by writing to the address above. You also have the right to lodge a complaint with the Portuguese data protection authority (CNPD, cnpd.pt) or your local authority.</p>
+</div>
+</main>
+<script src="config.js"></script>
+<script>
+(function(){
+  var l='pt';try{l=localStorage.getItem('lang')||'pt'}catch(e){}
+  var q=/[?&]lang=(en|pt)/.exec(location.search);if(q)l=q[1];
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-l]').forEach(function(d){d.hidden=d.dataset.l!==l});
+  var c=window.SITE_ANALYTICS||{},on=!!(c.provider&&c.id);
+  document.querySelectorAll('[data-stats]').forEach(function(e){e.hidden=(e.dataset.stats==='on')!==on});
+  if(l==='en')document.title='Privacy | António Tânger Corrêa';
+})();
+</script>
+</body>
+</html>

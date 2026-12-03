@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsletters | António Tânger Corrêa</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Rubik';font-weight:300;font-display:swap;src:url(fonts/rubik-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:500;font-display:swap;src:url(fonts/rubik-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:800;font-display:swap;src:url(fonts/rubik-latin-800-normal.woff2) format('woff2')}
+:root{--ink:#181716;--blue:#0F3B8C;--red:#C8102E;--muted:#5b6070;--line:#dfe3ec;--soft:#F4F6FA}
+body{margin:0;font-family:'Rubik',system-ui,sans-serif;font-weight:300;line-height:1.6;color:var(--ink);background:#fff}
+main{max-width:1180px;margin:0 auto;padding:3.5rem 1.5rem 5rem}
+h1{font-weight:800;text-transform:uppercase;font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0 0 .6rem}
+.lede{color:var(--muted);margin:0 0 2.5rem}
+a{color:var(--blue)}
+.back{display:inline-block;margin-bottom:2rem;text-decoration:none;border-bottom:2px solid var(--red);color:inherit}
+.nls{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.6rem}
+.nl{display:block;text-decoration:none;color:inherit}
+.nl img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;background:var(--soft);box-shadow:0 0 0 1px var(--line);transition:transform .3s,box-shadow .3s}
+.nl:hover img{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.15)}
+.nl b{display:block;margin-top:.8rem;font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:.95rem}
+.nl span{display:block;font-size:.85rem;color:var(--muted);line-height:1.35;margin-top:.2rem}
+</style>
+</head>
+<body>
+<main>
+<a class="back" id="back" href="index.html#newsletters">← Voltar ao site</a>
+<h1 id="h">Newsletters</h1>
+<p class="lede" id="l">Todas as edições, da mais recente para a mais antiga.</p>
+<div class="nls" id="nls"></div>
+</main>
+<script>
+(function(){
+  var NL=[{"data": "Outubro 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Outubro 2026", "titulo_en": "Portugal First in the European Parliament, October 2026", "url": "newsletters/2026-10.pdf", "capa": "newsletters/2026-10.jpg"}, {"data": "Setembro 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Setembro 2026", "titulo_en": "Portugal First in the European Parliament, September 2026", "url": "newsletters/2026-09.pdf", "capa": "newsletters/2026-09.jpg"}, {"data": "Agosto 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Agosto 2026", "titulo_en": "Portugal First in the European Parliament, August 2026", "url": "newsletters/2026-08.pdf", "capa": "newsletters/2026-08.jpg"}, {"data": "Julho 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Julho 2026", "titulo_en": "Portugal First in the European Parliament, July 2026", "url": "newsletters/2026-07.pdf", "capa": "newsletters/2026-07.jpg"}, {"data": "Junho 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Junho 2026", "titulo_en": "Portugal First in the European Parliament, June 2026", "url": "newsletters/2026-06.pdf", "capa": "newsletters/2026-06.jpg"}, {"data": "Maio 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Maio 2026", "titulo_en": "Portugal First in the European Parliament, May 2026", "url": "newsletters/2026-05.pdf", "capa": "newsletters/2026-05.jpg"}, {"data": "Abril 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Abril 2026", "titulo_en": "Portugal First in the European Parliament, April 2026", "url": "newsletters/2026-04.pdf", "capa": "newsletters/2026-04.jpg"}, {"data": "Março 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Março 2026", "titulo_en": "Portugal First in the European Parliament, March 2026", "url": "newsletters/2026-03.pdf", "capa": "newsletters/2026-03.jpg"}, {"data": "Fevereiro 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Fevereiro 2026", "titulo_en": "Portugal First in the European Parliament, February 2026", "url": "newsletters/2026-02.pdf", "capa": "newsletters/2026-02.jpg"}, {"data": "Janeiro 2026", "titulo": "Portugal Primeiro no Parlamento Europeu, Janeiro 2026", "titulo_en": "Portugal First in the European Parliament, January 2026", "url": "newsletters/2026-01.pdf", "capa": "newsletters/2026-01.jpg"}, {"data": "Dezembro 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Dezembro 2025", "titulo_en": "Portugal First in the European Parliament, December 2025", "url": "newsletters/2025-12.pdf", "capa": "newsletters/2025-12.jpg"}, {"data": "Novembro 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Novembro 2025", "titulo_en": "Portugal First in the European Parliament, November 2025", "url": "newsletters/2025-11.pdf", "capa": "newsletters/2025-11.jpg"}, {"data": "Outubro 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Outubro 2025", "titulo_en": "Portugal First in the European Parliament, October 2025", "url": "newsletters/2025-10.pdf", "capa": "newsletters/2025-10.jpg"}, {"data": "Setembro 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Setembro 2025", "titulo_en": "Portugal First in the European Parliament, September 2025", "url": "newsletters/2025-09.pdf", "capa": "newsletters/2025-09.jpg"}, {"data": "Agosto 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Agosto 2025", "titulo_en": "Portugal First in the European Parliament, August 2025", "url": "newsletters/2025-08.pdf", "capa": "newsletters/2025-08.jpg"}, {"data": "Julho 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Julho 2025", "titulo_en": "Portugal First in the European Parliament, July 2025", "url": "newsletters/2025-07.pdf", "capa": "newsletters/2025-07.jpg"}, {"data": "Junho 2025", "titulo": "Portugal Primeiro no Parlamento Europeu, Junho 2025", "titulo_en": "Portugal First in the European Parliament, June 2025", "url": "newsletters/2025-06.pdf", "capa": "newsletters/2025-06.jpg"}];
+  var LANG='pt';
+  try{LANG=(new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'pt')==='en'?'en':'pt'}catch(e){}
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  document.documentElement.lang=LANG;
+  if(LANG==='en'){document.getElementById('back').textContent='← Back to the site';document.getElementById('l').textContent='All issues, from the most recent to the oldest.'}
+  document.getElementById('nls').innerHTML=NL.map(function(x){return '<a class="nl" href="'+esc(x.url)+'" target="_blank" rel="noopener"><img src="'+esc(x.capa)+'" alt="" loading="lazy"><b>'+esc(x.data)+'</b><span>'+esc((LANG==='en'&&x.titulo_en)||x.titulo)+'</span></a>'}).join('');
+})();
+</script>
+</body>
+</html>
